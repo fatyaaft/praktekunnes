@@ -33,8 +33,7 @@ if (isset($_POST['username']) && isset($_POST['password'])) {
         echo "Username atau password salah";
     }
 } else {
-    // Jika tidak ada data POST (misalnya, setelah logout atau akses langsung), 
-    // Anda bisa mengarahkan pengguna ke halaman login (misal: index.html atau form login)
+    
     header("Location: index.html");
     exit();
 }
